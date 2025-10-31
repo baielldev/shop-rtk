@@ -1,0 +1,11 @@
+.HomePage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: #f6f6f6;
+  .page {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+}

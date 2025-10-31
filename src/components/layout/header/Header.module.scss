@@ -1,0 +1,35 @@
+.header {
+  background-color: #111;
+  color: #fff;
+  padding-block: 20px;
+
+  .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    h1 {
+      font-size: 24px;
+      color: #fff;
+    }
+
+    nav {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-right: 80px;
+
+      p {
+        margin: 0;
+        color: #ccc;
+        font-size: 16px;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+  }
+}

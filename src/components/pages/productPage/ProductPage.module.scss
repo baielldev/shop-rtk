@@ -1,0 +1,77 @@
+.ProductPage {
+  padding-block: 30px;
+  .content_title {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+    h1 {
+      font-size: 28px;
+      color: #000;
+      font-weight: 400;
+    }
+  }
+  .filtered {
+    padding-bottom: 20px;
+    select {
+      padding: 8px 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 16px;
+      color: #000;
+      background-color: #fff;
+      option {
+        padding: 8px 20px;
+        font-size: 16px;
+        color: #000;
+        background-color: #fff;
+      }
+    }
+  }
+  .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    .cardBox {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      width: 280px;
+      height: 380px;
+      img {
+        width: 100%;
+        max-width: 230px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 5px;
+      }
+      h1 {
+        font-size: 26px;
+        color: #000;
+      }
+      p {
+        font-size: 20px;
+        color: #000;
+      }
+
+      button {
+        padding: 8px 20px;
+        background: none;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        font-size: 16px;
+        color: #000;
+      }
+      &:hover {
+        transform: scale(1.01);
+        transition: 0.3s ease;
+        border: 2px solid #ccc;
+      }
+    }
+  }
+}
